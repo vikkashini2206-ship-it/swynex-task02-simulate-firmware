@@ -1,0 +1,8 @@
+﻿sample_id,sensor,value,threshold,status,fw_state
+SAMPLE-0001,voltage,42.00,60.00,open,NORMAL
+SUMMARY_TOTAL_ROWS,24
+SUMMARY_NORMAL,11
+SUMMARY_THRESHOLD_BREACH,13
+SUMMARY_CONSTRAINT_ERROR,0
+SUMMARY_INVALID_MISSING,0
+NOTE,Exact per-row log omitted locally; firmware_sim.exe blocked by Windows Application Control policy
